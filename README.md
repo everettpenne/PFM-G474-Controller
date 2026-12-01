@@ -41,7 +41,8 @@ It replaced the original dsPIC control system on the resonant supply from A. H. 
 ```
 docs/          design document, design-review slides, schematic PDFs, layout image, command reference, pin map
 hardware/      KiCad projects of the three board revisions that use this microcontroller:
-                 HVPS_Controller_V3, PFM-Controller_V4, PFM-Controller_V4_Rev2 (bills of materials and placement files included)
+                 HVPS_Controller_V3, PFM-Controller_V4, PFM-Controller_V4_Rev2 (bills of materials and placement files
+                 for V3 and V4)
 firmware/
   src/         the firmware: app/ (control, protection, commands), drivers/ (interfaces), bsp/stm32g4/ (register-level code),
                middleware/scpi/ (command parser)
